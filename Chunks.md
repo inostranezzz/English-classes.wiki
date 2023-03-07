@@ -565,7 +565,12 @@ in the end/in finally - в конце концов
 
 I'm used to it - я привык к этому
 
+I keep it to myself - я держу это в себе
 
+I keep myself to myself - я закрываюсь в себе
 
+I'm working from home next week
 
+I feel really low - совсем себя плохо чувствую
 
+There were fewer people, which was nice
